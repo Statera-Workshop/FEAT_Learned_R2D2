@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_r2d2_model.pth",
+      "run": "fm_r2d2",
+      "sha256": "3a33801a23e3b2ec878bb6e6f2f9dcc6566d0a7feb4a63db1854402a3220c5c2",
+      "mb": 1.6
+    }
+  ]
+}
