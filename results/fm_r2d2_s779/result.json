@@ -1,0 +1,32 @@
+{
+  "model": "fm_r2d2_s779",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "MMA_3px",
+  "value": 0.9349428415298462,
+  "baseline": 0.005227673798799515,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2052
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 16:15:05",
+  "extra": {
+    "params": 388858,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 779,
+    "bs": 8,
+    "mutual_matches": 184.47000122070312,
+    "simple_reference": 0.005227673798799515,
+    "train_min": 8.0,
+    "peak_vram_gb": 0.86,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.8635202381014824,
+  "last10_loss": 0.4137597078084946,
+  "steps": 6000,
+  "gpu_h": 0.133,
+  "end": "2026-12-30 16:23:04"
+}
